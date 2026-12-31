@@ -36,10 +36,10 @@ Si trabajas en pocos proyectos o no usas Claude Code, copia los tres archivos de
 
 ## Instalar
 
-Una sola vez en cada ordenador. Sustituye `<ruta-o-url>` por la carpeta `afterdata-plugins` o por la dirección del repositorio:
+Una sola vez en cada ordenador:
 
 ```bash
-claude plugin marketplace add <ruta-o-url>
+claude plugin marketplace add JavierDura/afterdata-plugins
 claude plugin install afterdata-filemaker-standards@afterdata-plugins
 ```
 
