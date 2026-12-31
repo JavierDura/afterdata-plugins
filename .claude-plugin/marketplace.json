@@ -1,0 +1,15 @@
+{
+  "name": "afterdata-plugins",
+  "owner": {
+    "name": "Afterdata"
+  },
+  "metadata": {
+    "description": "Normas de FileMaker de Afterdata para el ADK."
+  },
+  "plugins": [
+    {
+      "name": "afterdata-filemaker-standards",
+      "source": "./afterdata-filemaker-standards"
+    }
+  ]
+}
