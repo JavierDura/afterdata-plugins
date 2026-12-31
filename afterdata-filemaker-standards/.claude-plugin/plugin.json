@@ -1,0 +1,14 @@
+{
+  "author": {
+    "name": "Afterdata",
+    "url": "https://afterdata.es"
+  },
+  "description": "Convenciones de nomenclatura y diseño de Afterdata para FileMaker. Un proyecto las aplica declarando el paquete de normas «afterdata».",
+  "displayName": "Normas FileMaker de Afterdata",
+  "keywords": [
+    "filemaker",
+    "standards"
+  ],
+  "name": "afterdata-filemaker-standards",
+  "version": "0.2.0"
+}
